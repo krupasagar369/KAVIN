@@ -1,0 +1,1 @@
+Place approved Kavin photos in the appropriate folders. Current demo pages still use external Unsplash image URLs. Update the src files to /images/<category>/<filename> once local photos are supplied.

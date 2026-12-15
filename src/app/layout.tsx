@@ -1,0 +1,2 @@
+import PageContact from '@/components/page-contact';
+import type {Metadata} from 'next';import './globals.css';import {Header,Footer} from '@/components/site';export const metadata:Metadata={title:{default:'Kavin Group | Move. Live. Grow.',template:'%s | Kavin Group'},description:'Discover Kavin Group: transportation, home textiles and business solutions.'};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><Header/><main>{children}</main><PageContact/><Footer/></body></html>}
